@@ -24,9 +24,9 @@
 - 그 릴리스의 설치 파일을 내려받을 수 있는 동안에는 같은 릴리스의 대응 소스 묶음을 지우거나 바꾸지 않습니다.
 - Qt · PySide6 · lxml(libiconv): 릴리스의 `SOURCE_NOTICE.txt` 를 보세요.
 
-## 상표
+## 상표 및 독립 개발 고지
 
-Claude·Claude Code 는 Anthropic, ChatGPT·Codex 는 OpenAI, Gemini·Antigravity 는 Google 의 이름(상표)입니다. 이 프로그램은 그 회사들과 제휴·후원·보증 관계가 없습니다.
+Claude·Claude Code 는 Anthropic, ChatGPT·Codex 는 OpenAI, Gemini·Antigravity 는 Google 의 이름(상표)이며, International Baccalaureate·MYP 는 International Baccalaureate Organization(IBO) 의 등록 상표입니다. 이 프로그램은 그 회사·기관들과 제휴·후원·보증·승인 관계가 없습니다. (This software is not affiliated with or endorsed by the IBO.)
 
 ---
 
