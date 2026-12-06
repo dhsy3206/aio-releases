@@ -17,7 +17,7 @@
 
 ## 제3자 오픈소스 구성요소
 
-설치 파일에는 FFmpeg(GPL-3.0 이상) · Ghostscript(AGPL-3.0 이상) · Qt·PySide6(LGPL-3.0) · lxml 안의 GNU libiconv(LGPL-2.1 이상) · Rust 오픈소스 크레이트(MIT · Apache-2.0 · BSD 등) 등이 함께 담겨 있습니다. 각 구성요소는 그 라이선스가 허락하는 대로 복제·수정·재배포·역분석할 수 있고, 이 안내는 그 권리를 제한하지 않습니다.
+설치 파일에는 FFmpeg(GPL-3.0 이상) · Ghostscript(AGPL-3.0 이상) · Qt·PySide6(LGPL-3.0) · lxml 안의 GNU libiconv(LGPL-2.1 이상) · Node.js v22.23.4(MIT 등) · qrcode.js(MIT) · Rust 오픈소스 크레이트(MIT · Apache-2.0 · BSD 등) 등이 함께 담겨 있습니다. 각 구성요소는 그 라이선스가 허락하는 대로 복제·수정·재배포·역분석할 수 있고, 이 안내는 그 권리를 제한하지 않습니다.
 
 - 라이선스 전문: 설치 폴더의 `_internal\licenses\`
 - FFmpeg · Ghostscript 의 대응 소스: 같은 릴리스의 `AIO_FFmpeg_corresponding_source_….zip` · `AIO_Ghostscript_corresponding_source_….zip` (신청이나 추가 비용 없이 받을 수 있습니다)
@@ -26,7 +26,7 @@
 
 ## 상표 및 독립 개발 고지
 
-Claude·Claude Code 는 Anthropic, ChatGPT·Codex 는 OpenAI, Gemini·Antigravity 는 Google 의 이름(상표)이며, International Baccalaureate·MYP 는 International Baccalaureate Organization(IBO) 의 등록 상표입니다. 이 프로그램은 그 회사·기관들과 제휴·후원·보증·승인 관계가 없습니다. (This software is not affiliated with or endorsed by the IBO.)
+Claude·Claude Code 는 Anthropic, ChatGPT·Codex 는 OpenAI, Gemini·Antigravity 는 Google 의 이름(상표)이며, International Baccalaureate·MYP 는 International Baccalaureate Organization(IBO) 의 등록 상표입니다. 이 프로그램은 그 회사·기관들과 제휴·후원·보증·승인 관계가 없습니다. (This software is not affiliated with or endorsed by the IBO.) 또한 교실 협업 보드(47번)는 교실 내 로컬 네트워크용으로 독립 개발된 도구이며, 특정 외부 온라인 협업 보드 서비스나 제3자 상표권자와 제휴·승인·후원·연동 관계가 없습니다.
 
 ---
 
